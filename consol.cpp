@@ -193,7 +193,7 @@ void Logic() {
 
     // Поедание еды
     if (snake[0].x == fruit.x && snake[0].y == fruit.y) {
-        score += 50; //Был изменён счёт
+        score += 30; //Был изменён счёт
         // Добавление нового сегмента змейке
         snake.push_back(snake.back());
         // Спавн новой еды
